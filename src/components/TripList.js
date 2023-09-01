@@ -1,39 +1,42 @@
 import React, { useState, useEffect, useCallback } from 'react'
 import './TripList.css'
 
-export default function TripList() {
-    const [trips, setTrips] = useState([])
-    const [url, setUrl] = useState('http://localhost:3000/trips')
+export default function FixtureList() {
+    const [fixtures, setFixtures] = useState([])
+    const [url, setUrl] = useState('http://localhost:3000/')
 
-const fetchTrips = useCallback(async () => {
+const fetchFixtures = useCallback(async () => {
   const response = await fetch(url)
   const json = await response.json()
-  setTrips(json)
+  setFixtures(json)
 }, [url])
 
     useEffect(() => {
-      fetchTrips() 
-    }, [fetchTrips])
+      fetchFixtures() 
+    }, [fetchFixtures])
 
   return (
     <div className='trip-list'>
-    <h2>Trip List</h2>
-    <ul>
-      {trips.map(trip => (
-        <li key={trip.id}>
-          <h3>{trip.title}</h3>
-          <p>{trip.price}</p>
-        </li>
-      ))}
-    </ul>
+    <h2>Fixtures Season 23/24</h2>
     <div className='filters'>
-      <button onClick={() => setUrl('http://localhost:3000/trips?loc=Europe')}>
-      European Trips
+      <button className="away" onClick={() => setUrl('http://localhost:3000/away')}>
+      Away
       </button>
-      <button onClick={() => setUrl('http://localhost:3000/trips')}>
-      All Trips
+      <button className="home" onClick={() => setUrl('http://localhost:3000/home')}>
+      Home
       </button>
     </div>
+    <ul>
+      {fixtures.map(fixture => (
+        <li key={fixture.Rnd}>
+          <h3> Match Day: {fixture.Rnd}</h3>
+          <h3>{fixture.Date}</h3>
+          <h3>{fixture.vs}</h3>
+          <p>{fixture.H_A}</p>
+          <p>Res: {fixture.Result}</p>
+        </li>
+      ))}
+    </ul>    
     </div>
   )
 }

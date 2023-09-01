@@ -1,0 +1,274 @@
+{
+    "away": [
+    {
+        "Rnd": "1",
+        "Date": "13-08-2023",
+        "vs": "Chelsea",
+        "H_A": "Stamford Bridge",
+        "Result": "1-1"
+    },
+    {
+        "Rnd": "3",
+        "Date": "27-08-2023",
+        "vs": "Newcastle United",
+        "H_A": "St James Park",
+        "Result": "NRY"
+    },
+    {
+        "Rnd": "5",
+        "Date": "16-09-2023",
+        "vs": "Wolverhampton Wanderers",
+        "H_A": "Molineux",
+        "Result": "NRY"
+    },
+    {
+        "Rnd": "7",
+        "Date": "01-10-2023",
+        "vs": "Tottenham Hotspur",
+        "H_A": "Tottenham Hotspur Stadium",
+        "Result": "NRY"
+    },
+    {
+        "Rnd": "8",
+        "Date": "07-10-2023",
+        "vs": "Brighton & Hove Albion",
+        "H_A": "Falmer Stadium",
+        "Result": "NRY"
+    },
+    {
+        "Rnd": "10",
+        "Date": "28-10-2023",
+        "vs": "Nottingham Forest",
+        "H_A": "Anfield",
+        "Result": "NRY"
+    },
+    {
+        "Rnd": "11",
+        "Date": "04-11-2023",
+        "vs": "Luton Town",
+        "H_A": "Kenilworth Road",
+        "Result": "NRY"
+    },
+    {
+        "Rnd": "13",
+        "Date": "25-11-2023",
+        "vs": "Manchester City",
+        "H_A": "Etihad Stadium",
+        "Result": "NRY"
+    },
+    {
+        "Rnd": "15",
+        "Date": "06-12-2023",
+        "vs": "Sheffield United",
+        "H_A": "Bramall Lane",
+        "Result": "NRY"
+    },
+    {
+        "Rnd": "16",
+        "Date": "09-12-2023",
+        "vs": "Crystal Palace",
+        "H_A": "Selhurst Park",
+        "Result": "NRY"
+    },
+    {
+        "Rnd": "19",
+        "Date": "26-12-2023",
+        "vs": "Burnley",
+        "H_A": "Turf Moor",
+        "Result": "NRY"
+    },
+    {
+        "Rnd": "21",
+        "Date": "13-01-2024",
+        "vs": "AFC Bournemouth",
+        "H_A": "Vitality Stadium",
+        "Result": "NRY"
+    },
+    {
+        "Rnd": "23",
+        "Date": "03-02-2024",
+        "vs": "Arsenal",
+        "H_A": "Emirates Stadium",
+        "Result": "NRY"
+    },
+    {
+        "Rnd": "25",
+        "Date": "17-02-2024",
+        "vs": "Brentford",
+        "H_A": "GTech Community Stadium",
+        "Result": "NRY"
+    },
+    {
+        "Rnd": "27",
+        "Date": "02-03-2024",
+        "vs": "Nottingham Forest",
+        "H_A": "City Ground",
+        "Result": "NRY"
+    },
+    {
+        "Rnd": "29",
+        "Date": "16-03-2024",
+        "vs": "Everton",
+        "H_A": "Goodison Park",
+        "Result": "NRY"
+    },
+    {
+        "Rnd": "32",
+        "Date": "06-04-2024",
+        "vs": "Manchester United",
+        "H_A": "Old Trafford",
+        "Result": "NRY"
+    },
+    {
+        "Rnd": "34",
+        "Date": "20-04-2024",
+        "vs": "Fulham",
+        "H_A": "Craven Cottage",
+        "Result": "NRY"
+    },
+    {
+        "Rnd": "35",
+        "Date": "27-04-2024",
+        "vs": "West Ham United",
+        "H_A": "London Stadium",
+        "Result": "NRY"
+    },
+    {
+        "Rnd": "37",
+        "Date": "11-05-2024",
+        "vs": "Aston Villa",
+        "H_A": "Villa Park",
+        "Result": "NRY"
+    }
+    ],
+
+    "home": [
+    {
+        "Rnd": "2",
+        "Date": "19-08-2023",
+        "vs": "AFC Bournemouth",
+        "H_A": "Anfield",
+        "Result": "3-1"
+    },        
+    {
+        "Rnd": "4",
+        "Date": "03-09-2023",
+        "vs": "Aston Villa",
+        "H_A": "Anfield",
+        "Result": "NRY"
+    },
+    {
+        "Rnd": "6",
+        "Date": "24-09-2023",
+        "vs": "West Ham United",
+        "H_A": "Anfield",
+        "Result": "NRY"
+    },
+    {
+        "Rnd": "9",
+        "Date": "21-10-2023",
+        "vs": "Everton",
+        "H_A": "Anfield",
+        "Result": "NRY"
+    },
+    {
+        "Rnd": "12",
+        "Date": "11-11-2023",
+        "vs": "Brentford",
+        "H_A": "Anfield",
+        "Result": "NRY"
+    },
+    {
+        "Rnd": "14",
+        "Date": "02-12-2023",
+        "vs": "Fulham",
+        "H_A": "Anfield",
+        "Result": "NRY"
+    },
+    {
+        "Rnd": "17",
+        "Date": "16-12-2023",
+        "vs": "Manchester United",
+        "H_A": "Anfield",
+        "Result": "NRY"
+    },
+    {
+        "Rnd": "18",
+        "Date": "23-12-2023",
+        "vs": "Arsenal",
+        "H_A": "Anfield",
+        "Result": "NRY"
+    },
+    {
+        "Rnd": "20",
+        "Date": "30-12-2023",
+        "vs": "Newcastle United",
+        "H_A": "Anfield",
+        "Result": "NRY"
+    },
+    {
+        "Rnd": "22",
+        "Date": "01-02-2024",
+        "vs": "Chelsea",
+        "H_A": "Anfield",
+        "Result": "NRY"
+    },
+    {
+        "Rnd": "24",
+        "Date": "10-02-2024",
+        "vs": "Burnley",
+        "H_A": "Anfield",
+        "Result": "NRY"
+    },
+    {
+        "Rnd": "26",
+        "Date": "24-02-2024",
+        "vs": "Luton Town",
+        "H_A": "Anfield",
+        "Result": "NRY"
+    },
+    {
+        "Rnd": "28",
+        "Date": "09-03-2024",
+        "vs": "Manchester City",
+        "H_A": "Anfield",
+        "Result": "NRY"
+    },
+    {
+        "Rnd": "30",
+        "Date": "30-03-2024",
+        "vs": "Brighton & Hove Albion",
+        "H_A": "Anfield",
+        "Result": "NRY"
+    },
+    {
+        "Rnd": "31",
+        "Date": "04-04-2024",
+        "vs": "Sheffield United",
+        "H_A": "Anfield",
+        "Result": "NRY"
+    },
+    {
+        "Rnd": "33",
+        "Date": "13-04-2024",
+        "vs": "Crystal Palace",
+        "H_A": "Anfield",
+        "Result": "NRY"
+    },
+    {
+        "Rnd": "36",
+        "Date": "04-05-2024",
+        "vs": "Tottenham Hotspur",
+        "H_A": "Anfield",
+        "Result": "NRY"
+    },
+    {
+        "Rnd": "38",
+        "Date": "19-05-2024",
+        "vs": "Wolverhampton Wanderers",
+        "H_A": "Anfield",
+        "Result": "NRY"
+    }
+    ]
+}
+
