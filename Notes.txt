@@ -1,0 +1,6 @@
+Install json-server:
+    npm i -g json-server
+
+Start json-server:
+    json-server --watch ./data/lfc.json
+
